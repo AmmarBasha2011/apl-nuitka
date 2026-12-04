@@ -1,6 +1,6 @@
 {
   "name": "nuitka",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "title": "مكتبة nuitka للغة APL",
   "description": "ترجمة بايثون إلى C. كلمات عربية للغة APL تلف حزمة nuitka.",
   "entry": "nuitka_funcs.py",
